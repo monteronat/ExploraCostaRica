@@ -203,6 +203,39 @@ footer p {
     margin: 8px;
 }
 
+.Experiencia {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.Experiencia {
+    background-color: #f5f5f5;
+    padding: 30px;
+    borer-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.Experiencia:hover {
+    transform: translateY(-8px);
+}
+
+.Experiencia span {
+    font-size: 45px;
+}
+ 
+ .Experiencia h3 {
+    margin: 15px 0 10px 0;
+}
+
+.Experiencia p {
+    color: #555;
+    line-height: 1.6;
+}
+    
 @media (max-width: 900px) {
     header {
         flex-direction: column;
@@ -220,6 +253,10 @@ footer p {
 
     .gastronomia {
         grid-template-columns: 1fr;
+    }
+
+    .Experiencia {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -271,5 +308,9 @@ footer p {
     }
     footer {
         padding: 40px 15px;
+    }
+
+    .Experiencia {
+        grid-template-columns: 1fr;
     }
 }
