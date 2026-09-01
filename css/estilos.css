@@ -254,8 +254,49 @@ footer p {
 .galeria img:hover {
     transform: scale(1.03);
 }
+
+.razones {
+    background-color: #e9f5ec;
+    padding: 80px 8%;
+}
+
+.razones h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.contenedor-razones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.razon {
+    background-color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.razon span {
+    font-size: 45px;
+}
+
+.razon h3 {
+    margin: 15px 0;
+}
+
+.razon p {
+    color: #555;
+    line-height: 1.6;
+}
     
 @media (max-width: 900px) {
+
+    .contenedor-razones {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
     .galeria {
         grid-template-columns: repeat(2, 1fr);
@@ -284,6 +325,10 @@ footer p {
 }
 
 @media (max-width: 600px) {
+
+    .contenedor-razones {
+        grid-template-columns: 1fr;
+    }
 
     .galeria {
         grid-template-columns: 1fr;
